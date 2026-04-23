@@ -1,0 +1,9 @@
+Django==4.2.11
+celery==5.3.6
+redis==5.0.3
+django-silk==5.1.0
+django-debug-toolbar==4.3.0
+pillow==10.3.0
+pytest==8.1.1
+pytest-django==4.8.0
+faker==24.4.0
